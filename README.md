@@ -3,7 +3,9 @@
 An interactive C++ simulation for exploring evolutionary dynamics on graph networks, featuring an AI assistant powered by Groq to help you understand the simulation.
 
 ### Full Development History
+Earlier commits live in my C++ practice repo; this repo is a clean copy of that work.
 [github.com/Nathan1188101/cpp/tree/main/graphics](https://github.com/Nathan1188101/cpp/tree/main/graphics)
+
 
 <p align="center">
   <img src="docs/images/grid-llm.jpg" width="49%" alt="10x10 lattice graph mid-simulation with the AI assistant panel open">
